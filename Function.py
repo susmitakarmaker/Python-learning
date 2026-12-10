@@ -1,3 +1,18 @@
+# User define function
+# 2 parameter:
+def add(x,y):
+  sum = x+y
+  print(sum)
+add(20,70)
+add(50,60)
+
+# 3 parameter:
+def addition(x,y,z):
+  sum = x+y+z
+  print(sum)
+addition(30,50,40)
+
+# fahrenheit_to_celsius
 def fahrenheit_to_celsius(fahrenheit):
   return (fahrenheit - 32) * 5 / 9
 
